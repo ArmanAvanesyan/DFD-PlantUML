@@ -1,6 +1,6 @@
 # DFD-PlantUML
 
-The official PlantUML library for Level 0 context diagrams and Level 1 data-flow diagrams. It generates Graphviz DOT through PlantUML macros. Experiments live in [ArmanAvanesyan/test](https://github.com/ArmanAvanesyan/test); official library files never import that repository.
+The official PlantUML library for Level 0 context diagrams and Level 1 data-flow diagrams. It generates Graphviz DOT through PlantUML macros. The [archived experiments](https://github.com/ArmanAvanesyan/test) are available for historical reference. Official library files never import them.
 
 ## Installation
 
@@ -105,6 +105,6 @@ endDfd()
 
 Run `python3 -m unittest discover -s tests -v`, then `python3 scripts/check.py --toolchain baseline` and `python3 scripts/check.py --toolchain current` from a checkout with Python 3.10+ and Docker. See the compatibility and release guides for remote and archive verification.
 
-Level 0–1 is implemented. Level 2, alternate notations, automatic hierarchy linking, and experimental `DFD_INIT`/uniform `DFD_*` APIs remain outside the supported library. Experiments stay in the testing repository.
+Level 0–1 is implemented. Level 2, alternate notations, automatic hierarchy linking, and experimental `DFD_INIT`/uniform `DFD_*` APIs remain outside the supported library. Use the [feature request form](https://github.com/ArmanAvanesyan/DFD-PlantUML/issues/new?template=feature_request.yml) to propose changes.
 
 Version **0.2.0** is the proposed release candidate for the compatible Level 0–1 consolidation; publication is pending. See the [proposed release notes](docs/RELEASE_NOTES.md). The historical `v0.1.0` tag is unchanged. License: [MIT](LICENSE).
