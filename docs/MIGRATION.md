@@ -1,6 +1,6 @@
 # Migrating to the consolidated library
 
-Use `ArmanAvanesyan/DFD-PlantUML` for supported Level 0 and Level 1 diagrams. `ArmanAvanesyan/test` remains an experimental repository; official diagrams must not depend on its files. This guide describes the proposed 0.2.0 consolidation; publication remains pending.
+Use `ArmanAvanesyan/DFD-PlantUML` for supported Level 0 and Level 1 diagrams. The experimental repository `ArmanAvanesyan/test` is archived. Remove dependencies on its files before migrating. This guide covers the proposed 0.2.0 consolidation.
 
 ## Install one matching set
 
@@ -46,6 +46,6 @@ Validation stays off by default. Add `SetValidation(1)` before `startDfd()` to r
 
 ## Experimental features
 
-Do not migrate experimental `DFD_INIT`, `DFD_PROFILE_*`, or uniform `DFD_*` APIs by merely replacing the include URL. Rewrite those diagrams against the supported calls above. Level 2, alternate notations, cross-diagram balancing, automatic hierarchy linking, themes, and CLI generation remain outside the official library. Keep experiments in the testing repository.
+Do not migrate experimental `DFD_INIT`, `DFD_PROFILE_*`, or uniform `DFD_*` APIs by merely replacing the include URL. Rewrite those diagrams against the supported calls above. Level 2, alternate notations, cross-diagram balancing, automatic hierarchy linking, themes, and CLI generation remain outside the official library. See the [contribution guide](../CONTRIBUTING.md) to propose a new feature.
 
 Before upgrading a project, render its diagrams with a pinned supported toolchain, inspect representative outputs, and retain the old source pin until the results are accepted. See [release verification](RELEASING.md) for the candidate gate.
